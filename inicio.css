@@ -1,0 +1,96 @@
+.monitor1 img{
+    width: 300px;
+    height: 300px;
+}
+.teclado1 img{
+    width: 300px;
+    height: 250px;
+    border-radius: 10px;
+    margin-left: 5px;
+}
+.mouse1 img{
+    width: 300px;
+    height: 299px;
+    border-radius: 10px;
+    margin-left: 5px;
+}
+.monitor1{
+    background-color: rgb(178, 178, 179);
+    padding: 10px;
+    margin-right: 40px;
+    margin-left: 10px;
+    border-radius: 10px;
+}
+.teclado1{
+    background-color: rgb(178, 178, 179) ;
+    margin-left: 10px;
+    margin-right: 20px;
+    padding: 20px;
+    border-radius: 10px;
+}
+.mouse1{
+    background-color: rgb(178, 178, 179);
+    margin-left: 30px;
+    padding: 20px;
+    margin-right: 40px;
+    border-radius: 10px;
+    
+}
+.principal{
+    margin-left: 110px;
+    margin-right: 50px;
+    
+}
+.principal{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)) 
+}
+.titulo a{
+   color: rgb(1, 236, 21);
+    
+
+   
+}
+.titulo h1{
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: 100px;
+    color: rgb(249, 252, 255);
+    margin-top: 5px;
+    text-shadow: 
+  0 0 5px #fff, 
+  0 0 10px #fff, 
+  0 0 20px #0e3d3d, 
+  0 0 30px #06d1fa;
+}
+.titulo p{
+    color: azure;
+
+}
+.carrusel{
+    width: 300px;
+    height: 300px;
+    background-color: rgb(3, 3, 3);
+    border-radius: 10px;
+
+}
+body {
+    background-image: url(img/accesorios\ \(2\).png);
+    background-size: cover;       
+    background-position: center;  
+    background-repeat: no-repeat; 
+    background-attachment: fixed;
+}
+.logo img{
+    width: 100px;
+    height: 100px;
+    margin-left: 20px;
+    margin-top: 20px;
+    float: left;
+    border-radius: 50px;
+}
+.letraso img{
+    width: 50px;
+    height: 50px;
+    border-radius: 50px;
+}
+

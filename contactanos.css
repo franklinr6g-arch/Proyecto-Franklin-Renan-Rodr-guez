@@ -1,0 +1,47 @@
+.decimo h1{
+    font-size: 80px;
+    font-family: unset;
+    color: rgb(253, 7, 60);
+    margin-top: 2px;
+        text-shadow: 
+  0 0 5px #e0acac, 
+  0 0 10px #ecafaf, 
+  0 0 20px #e21010, 
+  0 0 30px #fa0606;
+}
+body{
+    background-color: rgb(217, 208, 226);
+}
+.cuadro td{
+   color: blue;
+   width: 120px;
+   height: 60px;
+}
+.cuadro th{
+    color: rgb(160, 28, 28);
+    width: 120px;
+    height: 60px;
+}
+.cuadro table{
+    border-radius: 10px;
+    box-shadow: 10px;
+    background-color: rgb(177, 204, 174);
+}
+
+
+body {
+    background-image: url(img/franklin.png);
+    background-size: cover;       
+    background-position: center;  
+    background-repeat: no-repeat; 
+    background-attachment: fixed;
+}
+
+.cuadro{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    margin-right: 50px;
+}
+.segundo{
+    color: aliceblue;
+}

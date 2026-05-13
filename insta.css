@@ -1,0 +1,98 @@
+.parte1{
+    float: left;
+    
+    width: 60%;
+}
+.foto{
+    width: 700px;
+    margin-left: 10%;
+}
+@font-face {
+    font-family: Instagram;
+    src: url(font/Instagram\ Sans\ Medium.ttf);
+}
+body{
+    font-family: "Instagram";
+    background-color: #d1d4d8;
+}    
+.parte2{
+    margin-left: 60%;
+   
+}
+.parte1 p{
+    text-align: center;
+    font-size: 330%;
+    line-height: 0.2;
+}
+.logo{
+    margin: 2%;
+}
+.formulario{
+    padding-top: 35%;
+    padding-left: 10%;
+}
+.formulario input{
+    width: 500px;
+    height: 55px;
+}
+.Crear{
+    width: 500px !important;
+    height: 45px;
+    background-color: rgb(139, 198, 247);
+    border-radius: 30px;
+    color: rgb(248, 251, 253);
+    border-color: darkgrey;
+    font-weight: bold;
+    border: 0;
+}
+.iniciar{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #f0f2f5;
+    width: 500px ;
+    height: 45px ;
+    border-radius: 30px;
+    color: rgb(66, 77, 90);
+    border-color: rgb(209, 212, 216);
+    font-weight: bold;
+}
+.retraso{
+    width: 500px;
+    height: 45px;
+    border-radius: 30px;
+    color: rgb(red, green, blue);
+    border-color: rgb(248, 251, 253);
+    font-weight: bold;
+    background-color: rgba(255, 255, 255, 0.5);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+}
+.nuevo{
+    width: 500px;
+    height: 45px;
+    border-color: rgb(33, 102, 231);
+    color: rgb(17, 94, 236);
+    border-radius: 30px;
+    font-weight: bold;
+}
+.imagen{
+    width: 100px;
+    margin-left: 200px;
+    border-radius: 30px;
+}
+.primero{
+    border-radius: 15px;
+}
+.segundo{
+    border-radius: 15px;
+}
+.boton{
+    width: 40px;
+    height: 30px;
+}
+.codigo{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}

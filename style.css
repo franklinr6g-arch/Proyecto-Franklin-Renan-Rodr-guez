@@ -1,0 +1,89 @@
+
+
+.caja2{
+ background-color: blueviolet;
+ width: 100%;
+ min-height: 20vh;
+ margin: 0px;
+ margin-bottom: 0;
+ margin-top: 0;
+ padding: 10px;
+ 
+ }
+.caja2 a:hover{
+    color: #eaeffa !important;
+}
+
+
+.caja3{
+    color: #eff1f3;
+}
+
+h1{
+    font-size: 3rem;
+    font-family: sans-serif;
+}
+
+.caja3{
+    background-color: rgb(161, 85, 233);
+    width: 100%;
+    min-width: 55vh;
+    margin: 0;
+    padding: 5px;
+}
+.h2{
+    background-color: rgb(20, 14, 14);
+}
+.servicios{
+    background-color: rgb(248, 248, 245);
+    color: white;
+    padding: 60px 20px;
+    text-align: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.servicios{
+    margin-bottom: 30px;
+    font-size: 28px;
+    font-weight: bold;
+
+}
+.contenedor-cuadros{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+.cuadro{
+    background-color: #bacdf0;
+    width: 300px;
+    height: 200px;
+    padding: 20px;
+    border-radius: 4px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    transition: all 0.3s ease;
+}
+.cuadro h3{
+    margin: 0 0 10px 0;
+    font-size: 22px;
+    color: #000000 !important;
+}
+.cuadro p{
+    margin: 0;
+    font-size: 16px;
+    line-height: 1.4;
+    opacity: 0.9;
+    color: #000000 !important;
+}
+
+footer{
+    background-color: darkorchid;
+    color: white;
+    width: 100%;
+    padding: 30px 0;
+    text-align: center;
+    margin: bold;
+
+}
